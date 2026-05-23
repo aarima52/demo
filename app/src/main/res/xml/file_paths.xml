@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- App-scoped external files — no permission needed -->
+    <external-files-path
+        name="backup_files"
+        path="Backup/" />
+    <external-files-path
+        name="app_external_root"
+        path="." />
+    <!-- Public Downloads/LuxinnInvoices for share-friendly PDFs -->
+    <external-path
+        name="external_files"
+        path="Download/LuxinnInvoices/" />
+    <external-path
+        name="external_downloads"
+        path="Download/" />
+    <!-- Internal files for PDF invoices / exports if needed -->
+    <files-path
+        name="internal_files"
+        path="." />
+    <!-- Cache files -->
+    <cache-path
+        name="cache"
+        path="." />
+</paths>
