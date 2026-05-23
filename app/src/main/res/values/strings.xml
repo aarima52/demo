@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Luxinn</string>
+    <string name="login_logo_description">Luxinn Hotel Logo</string>
+    <string name="dashboard_logo_description">Luxinn Hotel Logo</string>
+</resources>
